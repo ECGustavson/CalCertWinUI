@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="CalCertWinUI.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CalCertWinUI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:muxc="using:Microsoft.UI.Xaml.Controls"
+    mc:Ignorable="d"
+    Title="CalCertWinUI">
+    <Grid>
+        <muxc:NavigationView
+        x:Name="NavView" 
+        IsBackButtonVisible="Visible"
+        IsBackEnabled="True"
+        PaneDisplayMode="Auto"
+        Background="LightGray">
+
+            <muxc:NavigationView.MenuItems>
+                <muxc:NavigationViewItem Content="Set Folder Location" Icon="Folder" Tag="home"/>
+                <muxc:NavigationViewItem Content="Start Scale Cal" Icon="Add" Tag="scalecal"/>
+                <muxc:NavigationViewItem Content="Settings" Icon="Setting" Tag="settings"/>
+            </muxc:NavigationView.MenuItems>
+
+            <Frame x:Name="ContentFrame"/>
+        </muxc:NavigationView>
+    </Grid>
+</Window>

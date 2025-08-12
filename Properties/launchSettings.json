@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CalCertWinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "CalCertWinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
